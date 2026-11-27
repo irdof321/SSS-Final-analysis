@@ -1,0 +1,3 @@
+## Code and reproducibility
+
+The R scripts used for data cleaning, descriptive analyses and visualisation, together with the aggregate tables and figures, are available in the public project repository **[insert repository URL and release tag]**. A file named `simulated_sample_survey_results_300.csv` is provided solely for illustration and testing and contains synthetic observations, not survey participants' responses. The original individual-level responses are not publicly available. Consequently, the public repository documents the analytical workflow but does not allow the exact survey estimates to be regenerated without access to the confidential data.

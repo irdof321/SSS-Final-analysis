@@ -1,0 +1,35 @@
+# RStudio / R session files (may contain confidential respondent-level data)
+.Rproj.user/
+.Rhistory
+.RData
+.RDataTmp
+*.RData
+*.Rdata
+*.rds
+*.RDS
+.Rproj.user
+synthetic_workspace.RData
+
+# Local cleaned-data export: still created, but not version-controlled
+my_df.csv
+
+# Confidential input filenames used in the private work repository
+final_results.csv
+final_results_*.csv
+raw_results*.csv
+*respondent_level*.csv
+
+# Local renv library and cache (commit the lockfile and activation scripts)
+renv/library/
+renv/staging/
+renv/python/
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+
+# Generated local results; publish ONLY reviewed selections as release assets
+descriptives_plots/
+descriptives_tables/
+publication_outputs/
+csv_files/
